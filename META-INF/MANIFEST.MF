@@ -1,0 +1,15 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Car Fleet Monitor
+Bundle-SymbolicName: car.fleet.monitor
+Bundle-Version: 1.0.0.qualifier
+Automatic-Module-Name: car.fleet.monitor
+Bundle-ActivationPolicy: lazy
+Bundle-RequiredExecutionEnvironment: JavaSE-17
+Require-Bundle: org.eclipse.core.runtime
+Service-Component: OSGI-INF/car.components.PreventiveMaintenance.xml,
+ OSGI-INF/car.components.CarFleetManager.xml,
+ OSGI-INF/car.components.CarMaintenanceEngine.xml,
+ OSGI-INF/car.components.CarStatusSensorService.xml,
+ OSGI-INF/car.components.ScheduledMaintenance.xml
+Import-Package: org.osgi.service.component.annotations

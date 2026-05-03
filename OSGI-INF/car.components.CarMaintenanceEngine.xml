@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" deactivate="deactivate" modified="modified" name="car.components.CarMaintenanceEngine">
+   <service>
+      <provide interface="car.components.CarMaintenanceEngine"/>
+   </service>
+   <reference bind="addStrategy" cardinality="0..n" interface="car.api.MaintenanceStrategy" name="Strategy" policy="dynamic" unbind="removeStrategy"/>
+   <reference cardinality="1..1" field="sensor" interface="car.api.CarStatusSensor" name="sensor"/>
+   <implementation class="car.components.CarMaintenanceEngine"/>
+</scr:component>

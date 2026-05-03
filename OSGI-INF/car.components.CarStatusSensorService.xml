@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.1.0" deactivate="deactivate" name="car.components.CarStatusSensorService">
+   <service>
+      <provide interface="car.api.CarStatusSensor"/>
+   </service>
+   <implementation class="car.components.CarStatusSensorService"/>
+</scr:component>
